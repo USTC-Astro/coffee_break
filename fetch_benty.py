@@ -540,7 +540,10 @@ def _simple_source_summary(arxiv_id, votes, output_dir, paper_author=""):
             flags=re.DOTALL | re.IGNORECASE,
         )
         for i, block in enumerate(figure_envs, 1):
-            graphics = re.findall(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]+)\}", block)
+            graphics = re.findall(
+                r"\\(?:includegraphics|begin\{overpic\})(?:\[[^\]]*\])?\{([^}]+)\}",
+                block,
+            )
             if not graphics:
                 continue
             web_paths = []
