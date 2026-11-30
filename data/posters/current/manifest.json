@@ -1,10 +1,28 @@
 {
   "images": [
     {
-      "name": "01_2611.12734.png",
-      "url": "data/posters/current/01_2611.12734.png",
-      "poster_url": "data/generated_posters/2611.12734/poster.html",
-      "arxiv_id": "2611.12734"
+      "name": "01_2611.22771.png",
+      "url": "data/posters/current/01_2611.22771.png",
+      "poster_url": "data/generated_posters/2611.22771/poster.html",
+      "arxiv_id": "2611.22771"
+    },
+    {
+      "name": "02_2611.24204.png",
+      "url": "data/posters/current/02_2611.24204.png",
+      "poster_url": "data/generated_posters/2611.24204/poster.html",
+      "arxiv_id": "2611.24204"
+    },
+    {
+      "name": "03_2611.24203.png",
+      "url": "data/posters/current/03_2611.24203.png",
+      "poster_url": "data/generated_posters/2611.24203/poster.html",
+      "arxiv_id": "2611.24203"
+    },
+    {
+      "name": "04_2611.23988.png",
+      "url": "data/posters/current/04_2611.23988.png",
+      "poster_url": "data/generated_posters/2611.23988/poster.html",
+      "arxiv_id": "2611.23988"
     }
   ]
 }
