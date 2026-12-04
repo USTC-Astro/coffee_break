@@ -1,28 +1,28 @@
 {
   "images": [
     {
-      "name": "01_2611.22771.png",
-      "url": "data/posters/current/01_2611.22771.png",
+      "name": "01_2611.33798.png",
+      "url": "data/posters/current/01_2611.33798.png",
+      "poster_url": "data/generated_posters/2611.33798/poster.html",
+      "arxiv_id": "2611.33798"
+    },
+    {
+      "name": "02_2611.27236.png",
+      "url": "data/posters/current/02_2611.27236.png",
+      "poster_url": "data/generated_posters/2611.27236/poster.html",
+      "arxiv_id": "2611.27236"
+    },
+    {
+      "name": "03_2611.22771.png",
+      "url": "data/posters/current/03_2611.22771.png",
       "poster_url": "data/generated_posters/2611.22771/poster.html",
       "arxiv_id": "2611.22771"
     },
     {
-      "name": "02_2611.24204.png",
-      "url": "data/posters/current/02_2611.24204.png",
-      "poster_url": "data/generated_posters/2611.24204/poster.html",
-      "arxiv_id": "2611.24204"
-    },
-    {
-      "name": "03_2611.24203.png",
-      "url": "data/posters/current/03_2611.24203.png",
+      "name": "04_2611.24203.png",
+      "url": "data/posters/current/04_2611.24203.png",
       "poster_url": "data/generated_posters/2611.24203/poster.html",
       "arxiv_id": "2611.24203"
-    },
-    {
-      "name": "04_2611.23988.png",
-      "url": "data/posters/current/04_2611.23988.png",
-      "poster_url": "data/generated_posters/2611.23988/poster.html",
-      "arxiv_id": "2611.23988"
     }
   ]
 }
