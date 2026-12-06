@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Noise Sets the Floor on Variability</title>
+  <title>Noise Sets the Floor on Faint Variability</title>
   <script>
     window.MathJax = {
       tex: {
@@ -391,24 +391,18 @@
         min-height: 0;
       }
     }
-  
-.title-block { gap: 8px; }
-        .headline { font-size: 54px; line-height: 0.98; }
-        .subtitle { font-size: 21px; line-height: 1.08; }
-        .meta strong { font-size: 23px; line-height: 1.05; margin-bottom: 6px; }
-        .meta-author { font-size: 15px; line-height: 1.08; margin: 0 0 6px; }
-</style>
+  </style>
 </head>
 <body>
   <div class="screen-shell">
     <main class="poster" data-role="poster">
       <header class="header" data-role="header">
         <div class="title-block">
-          <h1 class="headline" data-role="headline">Noise Sets the Floor on Variability</h1>
-          <p class="subtitle">Bayesian structure functions recover weak AGN variability where noise-subtraction methods hit an artificial floor.</p>
+          <h1 class="headline" data-role="headline">Noise Sets the Floor on Faint Variability</h1>
+          <p class="subtitle">Bayesian structure functions recover weak AGN variability where noise-subtraction estimators hit an artificial floor.</p>
         </div>
         <div class="meta" data-role="meta">
-          <strong>arXiv:2611.27236 — Simulated light curves compare three structure-function estimators near photometric noise.</strong>
+          <strong>arXiv:2611.27236 — Structure function estimator comparison for noisy AGN light curves</strong>
           <div class="meta-author">Authors: Zhen-Bo Su, Zhen-Yi Cai, Ruisong Xia, Shi-Jiang Chen, Lulu Fan, Hengxiao Guo , Mouyuan Sun , Jun-Xian Wang</div>
           <div class="meta-content">
   <div class="meta-text">
@@ -427,25 +421,25 @@
         <aside class="text-column" data-role="text-column">
           <section class="text-card text-card-background">
             <h2>Background</h2>
-            <p>Time-domain surveys now probe optical variability close to photometric error, where weak signals are hard to recover. The structure function is standard for AGN variability, but its statistical limits were unclear.</p>
-            <div class="knowledge-gap">How reliably can structure functions recover intrinsic variability when amplitude approaches photometric noise?</div>
+            <p>Time-domain surveys now probe optical variability near the photometric error limit. The structure function is the standard tool for AGN variability, but its weak-signal recovery limits were unclear.</p>
+            <div class="knowledge-gap">How do structure-function estimators behave when intrinsic variability is comparable to photometric noise?</div>
           </section>
           <section class="text-card text-card-selling">
             <h2>What this paper is selling</h2>
-            <p>Simulated light curves with realistic errors compare non-parametric and parametric estimators. A Bayesian estimator stays nearly unbiased in the weak regime, while noise subtraction floors out.</p>
+            <p>Simulated light curves with realistic errors compare two non-parametric and one parametric estimator. A Bayesian approach stays nearly unbiased, while noise subtraction stalls at a precision-and-sampling floor.</p>
           </section>
           <section class="text-card text-card-results">
             <h2>Key results to remember</h2>
-            <ul><li>Pairwise noise subtraction hits an artificial floor set by photometric precision and sampling, not variability.</li><li>Bayesian estimation is nearly unbiased given well-calibrated errors and adequate sampling.</li><li>An idealized detection threshold links intrinsic variability, photometric precision, and pair counts.</li></ul>
+            <ul><li>Pairwise noise subtraction hits an artificial floor set by photometric precision and sampling, not variability.</li><li>The Bayesian estimator is nearly unbiased given well-calibrated errors and adequate pair counts.</li><li>An idealized detection threshold links intrinsic amplitude, photometric precision, and pair counts.</li></ul>
           </section>
         </aside>
         <section class="figure-panel" data-role="figure-panel" data-layout="hero-1">
           <figure class="figure-card" data-role="figure-card">
   <img src="assets/sf_ratio_0.050_seed_1_100_useNan_False_beta_1.0_nonmcmc.png" alt="Figure 4">
-  <figcaption><strong>Figure 4 |</strong> As intrinsic amplitude shrinks, noise-subtracted estimates flatten while Bayesian estimates track the true structure function.</figcaption>
+  <figcaption><strong>Figure 4 |</strong> As intrinsic amplitude shrinks from 0.05 to 0.005 mag, noise-subtraction estimates collapse while the Bayesian estimator tracks the true structure function.</figcaption>
 </figure><figure class="figure-card" data-role="figure-card">
   <img src="assets/var_snr_True_density_new.png" alt="Figure 3">
-  <figcaption><strong>Figure 3 |</strong> Real populations span the weak regime: extremely stable quasars and little red dots sit near photometric noise limits.</figcaption>
+  <figcaption><strong>Figure 3 |</strong> Distributions of variability amplitude relative to photometric error show little red dots and stable quasars sit deep in the weak-signal regime.</figcaption>
 </figure>
         </section>
       </section>

@@ -1,4 +1,4 @@
-# USTC Astro Coffee — 2026-12-04
+# USTC Astro Coffee — 2026-12-06
 
 Benty-Fields Journal Club 当前 agenda，投票前 4 篇
 

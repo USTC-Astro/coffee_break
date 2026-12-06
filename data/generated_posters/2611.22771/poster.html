@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>One X-ray exposure, half a dex</title>
+  <title>One X-ray exposure, half a dex black hole mass</title>
   <script>
     window.MathJax = {
       tex: {
@@ -398,8 +398,8 @@
     <main class="poster" data-role="poster">
       <header class="header" data-role="header">
         <div class="title-block">
-          <h1 class="headline" data-role="headline">One X-ray exposure, half a dex</h1>
-          <p class="subtitle">BADMET fuses variability timescales with other mass proxies to recover black hole masses from short baselines.</p>
+          <h1 class="headline" data-role="headline">One X-ray exposure, half a dex black hole mass</h1>
+          <p class="subtitle">BADMET fuses variability timescale, luminosity and excess variance to beat short observing baselines.</p>
         </div>
         <div class="meta" data-role="meta">
           <strong>arXiv:2611.22771 — BADMET: adaptive multi-relation black hole mass estimation from timing</strong>
@@ -421,25 +421,25 @@
         <aside class="text-column" data-role="text-column">
           <section class="text-card text-card-background">
             <h2>Background</h2>
-            <p>AGN variability is a promising route to black hole mass, but finite observing baselines systematically underestimate variability timescales, undermining single-source estimates.</p>
-            <div class="knowledge-gap">Short baselines bias variability timescales low, so variability alone cannot deliver reliable individual black hole masses.</div>
+            <p>AGN variability links timescales to black hole mass, offering a cheap alternative to reverberation mapping. But finite observing baselines systematically truncate measured timescales.</p>
+            <div class="knowledge-gap">Short baselines bias variability timescales low, so single-source masses from timing alone stay unreliable.</div>
           </section>
           <section class="text-card text-card-selling">
             <h2>What this paper is selling</h2>
-            <p>BADMET is an extendable framework that jointly assimilates multiple mass-related parameters, including variability timescales. It recovers masses to ≲0.5 dex from a single X-ray observation.</p>
+            <p>BADMET jointly fits timescale, X-ray luminosity and excess variance in one extendable Bayesian framework. It recovers masses to ≲0.5 dex from a single X-ray observation.</p>
           </section>
           <section class="text-card text-card-results">
             <h2>Key results to remember</h2>
-            <ul><li>Adding variability timescale improves mass recovery in simulated samples.</li><li>Observed-sample estimates agree better with literature reference masses.</li><li>Uncertainties stay below 0.5 dex even with one X-ray exposure.</li></ul>
+            <ul><li>Combined multi-parameter model gives the lowest NLL and tightest scatter in mock recovery.</li><li>Observed X-ray sample masses agree with literature references to ≲0.5 dex.</li><li>Multiple exposures can be merged, extending the framework to multi-wavelength inputs.</li></ul>
           </section>
         </aside>
         <section class="figure-panel" data-role="figure-panel" data-layout="hero-1">
           <figure class="figure-card" data-role="figure-card">
   <img src="assets/fig1.png" alt="Figure 1">
-  <figcaption><strong>Figure 1 |</strong> Simulated recovery across seven models: the combined model tracks the one-to-one line most tightly.</figcaption>
+  <figcaption><strong>Figure 1 |</strong> Mock recovery: the combined model tracks true masses along the one-to-one line, while single-parameter fits scatter widely.</figcaption>
 </figure><figure class="figure-card" data-role="figure-card">
   <img src="assets/fig3.png" alt="Figure 3">
-  <figcaption><strong>Figure 3 |</strong> Against literature masses, the combined model shows the best agreement for real X-ray sources.</figcaption>
+  <figcaption><strong>Figure 3 |</strong> Real X-ray sources: BADMET estimates cluster near literature masses, confirming the method survives genuine baseline limitations.</figcaption>
 </figure>
         </section>
       </section>
