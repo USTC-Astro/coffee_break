@@ -574,6 +574,31 @@ def _simple_source_summary(arxiv_id, votes, output_dir, paper_author=""):
             )
 
         if not fig_blocks:
+            inline_figures = re.finditer(
+                r"\\includegraphics(?:\[[^\]]*\])?\{([^}]+)\}"
+                r"\s*\\noindent\s*\\textbf\{Fig\.?~?(\d+)\s*\$\|\$\s*([^}]+)\}",
+                raw,
+                flags=re.DOTALL | re.IGNORECASE,
+            )
+            for match in inline_figures:
+                src = _find_graphic_file(src_dir, tex_path.parent, match.group(1))
+                if not src:
+                    log.warning(f"    找不到图片：{match.group(1)}")
+                    continue
+                rendered = _copy_or_render_graphic(src, fig_dir)
+                if not rendered:
+                    continue
+                number = match.group(2)
+                next_break = raw.find("\\clearpage", match.end())
+                tail = raw[match.end():next_break if next_break >= 0 else len(raw)]
+                caption = _clean_latex(match.group(3) + tail)
+                fig_blocks.append(
+                    f'<div id="div_fig{number}" markdown="1">\n\n'
+                    f'<img src="/data/figs/{arxiv_id}/{rendered.name}" alt="Fig{number}" width="100%"/>\n\n'
+                    f'**Figure {number}. -** {caption}\n\n</div>'
+                )
+
+        if not fig_blocks:
             raise ValueError("No figures found in source package.")
 
         header = (f"<!-- votes: {votes} -->\n\n"
