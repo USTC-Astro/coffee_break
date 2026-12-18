@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>One X-ray Exposure Now Yields Black Hole Mass</title>
+  <title>One X-ray exposure, 0.5 dex black hole masses</title>
   <script>
     window.MathJax = {
       tex: {
@@ -398,11 +398,11 @@
     <main class="poster" data-role="poster">
       <header class="header" data-role="header">
         <div class="title-block">
-          <h1 class="headline" data-role="headline">One X-ray Exposure Now Yields Black Hole Mass</h1>
-          <p class="subtitle">BADMET fuses variability timescale, luminosity, and excess variance into a single adaptive mass estimate.</p>
+          <h1 class="headline" data-role="headline">One X-ray exposure, 0.5 dex black hole masses</h1>
+          <p class="subtitle">BADMET combines variability timescale, luminosity, and variance to beat baseline-limited mass estimates</p>
         </div>
         <div class="meta" data-role="meta">
-          <strong>arXiv:2611.22771 — BADMET: adaptive multi-relation black hole mass estimation from timing</strong>
+          <strong>arXiv:2611.22771 — BADMET: adaptive multi-relation black hole mass estimation</strong>
           <div class="meta-author">Authors: Ruisong Xia, Yongquan Xue, Hao Liu, Guowei Ren, Mouyuan Sun , Qingwen Wu, Jialai Wang , Shuying Zhou et al.</div>
           <div class="meta-content">
   <div class="meta-text">
@@ -421,25 +421,25 @@
         <aside class="text-column" data-role="text-column">
           <section class="text-card text-card-background">
             <h2>Background</h2>
-            <p>AGN variability has long promised a way to weigh black holes, but short observing baselines systematically underestimate variability timescales, undermining single-source mass estimates.</p>
-            <div class="knowledge-gap">Finite baselines bias variability timescales low, so individual AGN masses stay unreliable despite the known mass-timescale correlation.</div>
+            <p>AGN variability timescales correlate with black hole mass, but finite observing baselines systematically underestimate the timescale, biasing individual mass estimates.</p>
+            <div class="knowledge-gap">Single-epoch variability mass estimates remain unreliable because baseline-limited timescales bias masses low.</div>
           </section>
           <section class="text-card text-card-selling">
             <h2>What this paper is selling</h2>
-            <p>BADMET combines variability timescale with luminosity and excess variance in one extendable Bayesian framework. It recovers masses to ≲0.5 dex from a single X-ray observation, even with truncated baselines.</p>
+            <p>BADMET jointly assimilates variability timescale, X-ray luminosity, and normalized excess variance in an extendable Bayesian framework. It recovers masses within 0.5 dex from a single X-ray observation.</p>
           </section>
           <section class="text-card text-card-results">
             <h2>Key results to remember</h2>
-            <ul><li>Combined multi-relation model achieves the lowest NLL and best mass recovery in mock tests.</li><li>On real X-ray data, predicted masses agree with literature values to ≲0.5 dex.</li><li>Multiple exposures can be merged, sharpening estimates for sources observed repeatedly.</li></ul>
+            <ul><li>Combined model achieves lowest NLL and RMSE across 100 mock sources.</li><li>Variability timescale inclusion improves mass recovery and agreement with reference masses.</li><li>Single X-ray exposure yields ≲0.5 dex uncertainties; multiple exposures can be combined.</li></ul>
           </section>
         </aside>
         <section class="figure-panel" data-role="figure-panel" data-layout="hero-1">
           <figure class="figure-card" data-role="figure-card">
   <img src="assets/fig1.png" alt="Figure 1">
-  <figcaption><strong>Figure 1 |</strong> Mock-sample recovery: the combined model tracks true masses along the one-to-one line, outperforming single-parameter fits.</figcaption>
+  <figcaption><strong>Figure 1 |</strong> Mock-sample recovery: the combined model (bold NLL) tracks the one-to-one line best among seven models.</figcaption>
 </figure><figure class="figure-card" data-role="figure-card">
   <img src="assets/fig3.png" alt="Figure 3">
-  <figcaption><strong>Figure 3 |</strong> Real X-ray sources: BADMET masses cluster near literature references, confirming the framework transfers beyond simulations.</figcaption>
+  <figcaption><strong>Figure 3 |</strong> Real X-ray sample: combined-model masses agree with literature references, validating single-exposure mass estimation.</figcaption>
 </figure>
         </section>
       </section>
